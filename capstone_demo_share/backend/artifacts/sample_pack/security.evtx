@@ -1,0 +1,28 @@
+<Events>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4624</EventID>
+      <TimeCreated SystemTime="2026-04-07T06:33:22Z" />
+      <Computer>dev-demo-host</Computer>
+      <Security UserID="S-1-5-21-demo" />
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">demo-user</Data>
+      <Data Name="ProcessName">C:\Windows\System32\winlogon.exe</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4688</EventID>
+      <TimeCreated SystemTime="2026-04-07T06:37:22Z" />
+      <Computer>dev-demo-host</Computer>
+      <Security UserID="demo-user" />
+    </System>
+    <EventData>
+      <Data Name="NewProcessName">C:\Users\demo-user\Downloads\eviltool.exe</Data>
+      <Data Name="CommandLine">"C:\Users\demo-user\Downloads\eviltool.exe" --install</Data>
+    </EventData>
+  </Event>
+</Events>
